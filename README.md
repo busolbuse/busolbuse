@@ -1,66 +1,60 @@
-# Hi there, I'm Buse! 👋
+# Hi, I'm Buse 👋
 
-Computer Engineering graduate with a strong focus on R&D and software engineering and a passionate **AI & Software Engineer** dedicated to building resilient, scalable backend architectures, autonomous systems, and mission-critical applications. 
+Software developer focused on **application security** and **open-source vulnerability research**,
+with a strong background in **AI & software engineering**. Computer Engineering graduate.
+I read code, find security bugs, report them through coordinated disclosure, and write about how they work.
 
-With a strong foundation in deep learning, computer vision, data analytics, and secure coding, I focus on bridging the gap between advanced artificial intelligence and robust systems engineering.
-
----
-
-### 🛠️ Tech Stack & Tooling
-
-*   **Programming Languages:** Python, C#, JavaScript, TypeScript, SQL (PostgreSQL)
-*   **AI & Computer Vision:** Deep Learning (LSTM), OpenCV, Kalman Filters, Lidar Integration, Autonomous Tracking
-*   **Backend & Cloud:** Node.js, AWS (Lambda, S3, Textract), Serverless Pipelines
-*   **Simulation & XR:** Unity 3D, Game Engine Architecture
-*   **Systems & Methodologies:** Linux Administration, Docker, SOLID Principles, Event-Driven Architecture
+- 🔭 Currently: auditing open-source projects (SSRF, access control, injection) and reporting responsibly
+- ✍️ I write about my findings and methodology at **[busolbuse.github.io](https://busolbuse.github.io)**
+- 🌱 Learning deeper: secure code review, exploit development, CVE research
+- 🤖 Also into: deep learning, computer vision and autonomous systems
 
 ---
 
-### 📂 Featured Repositories
+### 🔐 Security
 
-#### 🤖 [Hisse-Senedi-Tahmin-LSTM](https://github.com/busolbuse/Hisse-Senedi-Tahmin-LSTM)
-A Deep Learning project utilizing Long Short-Term Memory (LSTM) neural networks to analyze financial time series data and perform predictive stock price analysis. Built with Python.
+- Open-source code review and responsible disclosure (SECURITY.md / GHSA / huntr)
+- Focus areas: SSRF, broken access control, command injection, path traversal
+- Write-ups and disclosure timelines on my [blog](https://busolbuse.github.io)
 
-#### ☁️ [Serverless-Invoice-OCR-Pipeline](https://github.com/busolbuse) 
-A scalable, cost-effective cloud application that automatically extracts text from financial documents. Leveraging AWS Textract, S3, and Lambda to handle secure backend processing.
+### 🤖 AI & Software
 
-#### 🕹️ [Protocol: CORE (The Last Compiler)](https://github.com/busolbuse) 
-A cyber-dystopian 2D endless runner/platformer game engine architecture built using Unity and C#. Extensively implements SOLID principles and Event-Driven architecture for modular game loops.
+- Deep Learning (LSTM), OpenCV, computer vision, autonomous tracking
+- Backend architecture, serverless pipelines, event-driven design
+
+### 🛠️ Tech Stack
+
+- **Languages:** Python, C#, JavaScript, TypeScript, SQL (PostgreSQL)
+- **Backend & Cloud:** Node.js, Express, Prisma, AWS, Docker
+- **AI / Vision:** Deep Learning, OpenCV, Kalman Filters
+- **Tooling:** Linux, Git, semgrep, HTTP security testing
 
 ---
-- 📫 How to reach me: **bunal9373@gmail.com**
 
+### 📂 Some of my work
 
-<h3 align="left">Connect with me:</h3>
-<p align="left">
-<a href="https://www.linkedin.com/in/buse-berren-%C3%BCnal-9146b61a5/" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="rumeysa koc" height="30" width="40" /></a>
+- **[Hisse-Senedi-Tahmin-LSTM](https://github.com/busolbuse/Hisse-Senedi-Tahmin-LSTM)** — Financial time-series forecasting with LSTM neural networks (Python)
+- **[smart-city-explorer](https://github.com/busolbuse/smart-city-explorer)** — Smart city exploration project
+- **[backend_nodejs](https://github.com/busolbuse/backend_nodejs)** — Node.js backend work
+- 🔎 Security research & CVE write-ups → **[busolbuse.github.io](https://busolbuse.github.io)**
 
-<h3 align="left">Languages and Tools:</h3>
-<p align="left">
-<a href="https://www.typescriptlang.org/" target="_blank">
-<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/typescript/typescript-original.svg" width="40" height="40"/>
-</a>
-<a href="https://nodejs.org/" target="_blank">
-<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/nodejs/nodejs-original.svg" width="40" height="40"/>
-</a>
-<a href="https://expressjs.com/" target="_blank">
-<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/express/express-original.svg" width="40" height="40"/>
-</a>
-<a href="https://www.postgresql.org/" target="_blank">
-<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/postgresql/postgresql-original.svg" width="40" height="40"/>
-</a>
-<a href="https://www.prisma.io/" target="_blank">
-<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/prisma/prisma-original.svg" width="40" height="40"/>
-</a>
-<a href="https://git-scm.com/" target="_blank">
-<img src="https://www.vectorlogo.zone/logos/git-scm/git-scm-icon.svg" width="40" height="40"/>
-</a>
-<a href="https://www.docker.com/" target="_blank">
-<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/docker/docker-original.svg" width="40" height="40"/>
-</a>
-<a href="https://www.python.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" alt="python" width="40" height="40"/> </a>
+---
+
+### 📊 GitHub Stats
+
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api?username=busolbuse&show_icons=true&count_private=true&hide_border=true" height="160" alt="Buse's GitHub stats" />
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=busolbuse&layout=compact&hide_border=true&langs_count=8" height="160" alt="Top languages" />
 </p>
 
-<!--
-**busolbuse/busolbuse** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+<p align="center">
+  <img src="https://github-readme-streak-stats.herokuapp.com/?user=busolbuse&hide_border=true" height="160" alt="GitHub streak" />
+</p>
 
+---
+
+### 🌐 Connect
+
+[Blog](https://busolbuse.github.io) ·
+[LinkedIn](https://www.linkedin.com/in/buse-berren-unal/) ·
+[X](https://x.com/BusolBuse7)
